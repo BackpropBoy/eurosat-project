@@ -1,0 +1,7 @@
+torch
+torchvision
+torchgeo
+torchinfo
+numpy
+scikit-learn
+matplotlib
