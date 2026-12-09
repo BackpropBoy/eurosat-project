@@ -323,7 +323,7 @@ pip install -r requirements.txt
 
 The data is TorchGeo's EuroSAT; pass `download=True` the first time to download it into `data/`.
 
-The trained models (`.pt` files) are too big for GitHub. They're on Google Drive: TODO link.
+The trained models (`.pt` files) are too big for GitHub. They're on Google Drive: [models folder](https://drive.google.com/drive/folders/1IbKJF8PQf9lhJGbyHqY67Xjoqx70knuO?usp=sharing).
 
 TODO: link to the results notebook (loads the saved models and shows the test results, no training needed).
 
