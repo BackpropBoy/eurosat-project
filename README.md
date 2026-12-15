@@ -325,7 +325,7 @@ The data is TorchGeo's EuroSAT; pass `download=True` the first time to download 
 
 The trained models (`.pt` files) are too big for GitHub. They're on Google Drive: [models folder](https://drive.google.com/drive/folders/1IbKJF8PQf9lhJGbyHqY67Xjoqx70knuO?usp=sharing).
 
-TODO: link to the results notebook (loads the saved models and shows the test results, no training needed).
+**Note:** the notebooks are written for Google Colab. They read the data and the saved models from Google Drive at `/content/drive/MyDrive/eurosat/`, so they won't run anywhere else without changing those paths.
 
 ## 13. Files
 
@@ -337,6 +337,8 @@ TODO: link to the results notebook (loads the saved models and shows the test re
 | `notebooks/Project1.ipynb` | Looking at the data, bands, NDVI, clipping, checks, batch size and learning-rate search |
 | `notebooks/Project1_runs.ipynb` | All experiment runs, results tables, confusion matrices and per-class analysis |
 | `requirements.txt` | Libraries needed |
+
+The notebooks don't import from `src/`: they define their own functions (for example `prepare_tiny`, `prep_nir`), and the results in this README come from those notebook versions.
 
 ## 14. References
 

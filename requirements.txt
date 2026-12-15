@@ -1,7 +1,7 @@
-torch
-torchvision
-torchgeo
-torchinfo
-numpy
-scikit-learn
-matplotlib
+torch==2.14.1
+torchvision==0.29.1
+torchgeo==0.10.1
+torchinfo==1.8.0
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
